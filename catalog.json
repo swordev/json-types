@@ -23,6 +23,11 @@
       "patches": {
         "additionalProperties": false
       }
+    },
+    {
+      "name": "lego",
+      "url": "https://go-acme.github.io/lego/lego.jsonschema.json",
+      "keywords": ["acme"]
     }
   ]
 }

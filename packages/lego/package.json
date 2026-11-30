@@ -1,0 +1,41 @@
+{
+  "name": "@json-types/lego",
+  "version": "0.1.0",
+  "description": "TypeScript type for lego",
+  "keywords": [
+    "typescript",
+    "json-schema",
+    "schema",
+    "typing",
+    "type",
+    "lego",
+    "acme"
+  ],
+  "x-json-types": {
+    "lastChangeDate": "2026-11-30T10:50:18.078Z"
+  },
+  "homepage": "https://github.com/swordev/json-types/tree/main/packages/lego",
+  "bugs": {
+    "url": "https://github.com/swordev/json-types/issues",
+    "email": "juanrgm724@gmail.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/swordev/json-types"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Juanra GM",
+    "email": "juanrgm724@gmail.com",
+    "url": "https://github.com/juanrgm"
+  },
+  "main": "index.cjs",
+  "module": "index.mjs",
+  "files": [
+    "index.cjs",
+    "index.mjs",
+    "index.d.ts",
+    "schema.json",
+    "README.md"
+  ]
+}
