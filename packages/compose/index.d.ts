@@ -108,7 +108,6 @@ export type Service = ContainerSpec &
      * Commands to run before the container stops. If any command fails, the container stop is aborted.
      */
     pre_stop?: ServiceHook1[];
-    [k: string]: unknown;
   };
 /**
  * Either a dictionary mapping keys to values, or a list of strings.
@@ -521,7 +520,6 @@ export type PreStartHook = ContainerSpec & {
    * When true, the hook runs once per service replica instead of once per service.
    */
   per_replica?: boolean | string;
-  [k: string]: unknown;
 };
 /**
  * Network configuration for the Compose application.
@@ -730,7 +728,6 @@ export type Job = ContainerSpec &
        */
       schedule?: (string | Schedule)[];
     };
-    [k: string]: unknown;
   };
 /**
  * A list of unique string values.
@@ -1030,7 +1027,6 @@ export interface ContainerSpec {
               [k: string]: string | number | boolean | null;
             }
           | string[];
-        [k: string]: unknown;
       }[];
   /**
    * Add additional groups which user inside the container should be member of.
@@ -1399,7 +1395,6 @@ export interface ContainerSpec {
    * The working directory in which the entrypoint or command will be run
    */
   working_dir?: string;
-  [k: string]: unknown;
 }
 /**
  * Block IO limit for a specific device.
@@ -1680,7 +1675,6 @@ export interface WorkloadSpec {
    * Allocate a pseudo-TTY to service container.
    */
   tty?: boolean | string;
-  [k: string]: unknown;
 }
 /**
  * Override the default ulimits for the build container.
@@ -1861,7 +1855,6 @@ export interface Secret {
          * Specifies the name of the external secret.
          */
         name?: string;
-        [k: string]: unknown;
       };
   /**
    * Either a dictionary mapping keys to values, or a list of strings.
@@ -1931,7 +1924,6 @@ export interface Config {
          * Specifies the name of the external config. Deprecated: use the 'name' property instead.
          */
         name?: string;
-        [k: string]: unknown;
       };
   /**
    * Either a dictionary mapping keys to values, or a list of strings.
