@@ -221,6 +221,9 @@
         "keyType": {
           "$ref": "#/definitions/keyType"
         },
+        "privateKey": {
+          "type": "string"
+        },
         "preferredChain": {
           "type": "string"
         },

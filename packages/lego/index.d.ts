@@ -102,6 +102,7 @@ export interface CertificatesSettings {
   domains?: string[];
   csr?: string;
   keyType?: KeyType;
+  privateKey?: string;
   preferredChain?: string;
   profile?: string;
   enableCommonName?: boolean;
