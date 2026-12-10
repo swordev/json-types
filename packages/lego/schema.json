@@ -12,7 +12,10 @@
         "EC384",
         "RSA2048",
         "RSA4096",
-        "RSA8192"
+        "RSA8192",
+        "MLDSA44",
+        "MLDSA65",
+        "MLDSA87"
       ]
     },
     "pkcs12Formats": {
@@ -126,6 +129,9 @@
         },
         "s3Bucket": {
           "type": "string"
+        },
+        "stateless": {
+          "type": "boolean"
         }
       }
     },

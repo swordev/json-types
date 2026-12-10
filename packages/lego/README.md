@@ -22,5 +22,5 @@ import schema from "@json-types/lego/schema.json";
 
 TypeScript types generated automatically every night and published when there are changes.
 
-- Last change: 2026-12-09T10:49:39.188Z
+- Last change: 2026-12-10T14:01:07.463Z
 - Source URL: https://go-acme.github.io/lego/lego.jsonschema.json
