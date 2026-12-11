@@ -5,7 +5,8 @@
  * and run json-schema-to-typescript to regenerate this file.
  */
 
-export type KeyType = "EC256" | "EC384" | "RSA2048" | "RSA4096" | "RSA8192" | "MLDSA44" | "MLDSA65" | "MLDSA87";
+export type KeyType =
+  "EC256" | "EC384" | "RSA2048" | "RSA3072" | "RSA4096" | "RSA8192" | "MLDSA44" | "MLDSA65" | "MLDSA87";
 export type Pkcs12Formats = "DES" | "RC2" | "SHA256" | "PBMAC1";
 
 export interface Lego {
