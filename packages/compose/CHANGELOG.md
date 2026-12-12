@@ -1,5 +1,11 @@
 # @json-types/compose
 
+## 0.14.0
+
+### Minor Changes
+
+- [`617d045`](https://github.com/swordev/json-types/commit/617d0456a45a56e25306546e0d5ad8cbf6ad2204) Thanks [@github-actions[bot]](https://github.com/github-actions%5Bbot%5D)! - Update schema
+
 ## 0.13.0
 
 ### Minor Changes
