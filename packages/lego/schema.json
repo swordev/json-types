@@ -325,7 +325,30 @@
       "additionalProperties": false,
       "properties": {
         "command": {
-          "type": "string"
+          "oneOf": [
+            {
+              "type": "string",
+              "deprecated": true
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "run"
+              ],
+              "properties": {
+                "run": {
+                  "type": "string"
+                },
+                "arguments": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          ]
         },
         "timeout": {
           "type": "string"

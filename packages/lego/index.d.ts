@@ -136,7 +136,12 @@ export interface HooksSettings {
   post?: HookSettings;
 }
 export interface HookSettings {
-  command?: string;
+  command?:
+    | string
+    | {
+        run: string;
+        arguments?: string[];
+      };
   timeout?: string;
 }
 export interface LogSettings {
