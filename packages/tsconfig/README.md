@@ -22,5 +22,5 @@ import schema from "@json-types/tsconfig/schema.json";
 
 TypeScript types generated automatically every night and published when there are changes.
 
-- Last change: 2026-12-15T19:13:26.311Z
+- Last change: 2026-12-19T04:44:37.924Z
 - Source URL: https://json.schemastore.org/tsconfig.json
