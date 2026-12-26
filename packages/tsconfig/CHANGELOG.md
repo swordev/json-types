@@ -1,5 +1,13 @@
 # @json-types/tsconfig
 
+## 0.14.0
+
+### Minor Changes
+
+- [`a3057d7`](https://github.com/swordev/json-types/commit/a3057d7b1383381a563bb8b02f3eb8cae9535e60) Thanks [@github-actions[bot]](https://github.com/github-actions%5Bbot%5D)! - Update schema
+
+- [`3b8f746`](https://github.com/swordev/json-types/commit/3b8f746367bdd845d8ca326842471a90f078cfbb) Thanks [@github-actions[bot]](https://github.com/github-actions%5Bbot%5D)! - Update schema
+
 ## 0.13.0
 
 ### Minor Changes
