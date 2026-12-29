@@ -441,7 +441,10 @@ export interface CompilerOptionsDefinition {
      * Specify a set of entries that re-map imports to additional lookup locations.
      */
     paths?: {
-      [k: string]: string[];
+      /**
+       * @minItems 1
+       */
+      [k: string]: [string, ...string[]];
     } | null;
     /**
      * Specify a list of language service plugins to include.
